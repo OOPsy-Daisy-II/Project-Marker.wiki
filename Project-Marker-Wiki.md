@@ -1,5 +1,5 @@
-**### Introduction:**
 ***
+**### Introduction:**
 
 Group Members: 
 * Abdullah Ali - 816031079
@@ -30,10 +30,10 @@ software engineering best practices. The deliverables will include the functioni
 system, thorough testing, documentation, and a demonstration of the system grading a sample
 assignment and producing a PDF report. This will demonstrate mastery of Java, unit testing,
 object-oriented analysis and design, and software patterns
+
+
+
 ***
-
-
-
 **### Analysis:**
 
 Major Requirements:
@@ -47,7 +47,7 @@ Use Cases:
 Target Students: OOP I students
 
 
-
+***
 **### Design:**
 
 
@@ -56,7 +56,7 @@ Adherence to SOLID:
 Class Diagram: (attached) 
 
 
-
+***
 **### Implementation:**
 
 
@@ -64,7 +64,7 @@ How to run:
 Setup Requirements: 
 
 
-
+***
 **### Testing and Evaluation:**
 
 
