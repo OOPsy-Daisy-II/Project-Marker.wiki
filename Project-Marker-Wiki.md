@@ -11,6 +11,9 @@ Group Members:
 
 
 Project Scope:
+
+***
+
 This project aims to create an automated method for assessing Java assignments submitted by
 students. A student can submit a zip file with one or more Java application files for grading,
 and the system will accept it. After that, test cases will be run against the software to assess
@@ -34,13 +37,25 @@ object-oriented analysis and design, and software patterns
 
 
 **### Analysis:**
+***
+
 Major Requirements:
+***
+1. Take a zip folder containing student assignment Zip folders as input.
+2. Extract the Zip Folder and iterate through the student assignment Zip folders.
+3. Grade each assignment based on a set of parameters.
+4. Output the grade to a formatted PDF of student grades. 
+
+***
+
 Use Cases: 
 Target Students: OOP I students
 
 
 
 **### Design:**
+***
+
 Design patterns used:
 Adherence to SOLID: 
 Class Diagram: (attached) 
@@ -48,12 +63,16 @@ Class Diagram: (attached)
 
 
 **### Implementation:**
+***
+
 How to run: 
 Setup Requirements: 
 
 
 
 **### Testing and Evaluation:**
+***
+
 Test Cases and Suites: 
 Demo Video Link: 
 
