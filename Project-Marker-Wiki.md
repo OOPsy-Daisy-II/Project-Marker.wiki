@@ -1,5 +1,11 @@
 **### Introduction:**
 Group Members: 
+* Abdullah Ali - 816031079
+* Dimitri Gopaul - 816020479
+* Nicholas Ramroop - 816029783
+* Vinik Ramoutar - 816030997
+* Jonathan Elcock -
+* Varun Ramchune -
 
 
 Project Scope:
