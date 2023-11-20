@@ -6,8 +6,8 @@ Group Members:
 * Dimitri Gopaul - 816020479
 * Nicholas Ramroop - 816029783
 * Vinik Ramoutar - 816030997
-* Jonathan Elcock -
-* Varun Ramchune -
+* Jonathan Elcock - 816018870
+* Varun Ramchune - 826026884
 
 
 Project Scope:
@@ -52,7 +52,14 @@ Target Students: OOP I students
 
 
 Design patterns used:
+-Template for Testing student submissions
+- Observer to trigger the PDFGenerator to update the PDF
+- 
+
+
 Adherence to SOLID: 
+We tried to adhere to SOLID principles as far as possible. Some refactoring could definitely lead to improvement. 
+
 Class Diagram: (attached) 
 
 
