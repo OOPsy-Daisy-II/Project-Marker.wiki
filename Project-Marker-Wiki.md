@@ -73,6 +73,14 @@ The Observer design pattern is well suited to this scenario. It establishes a on
 We are able to create a responsive and modular system by using the Observer pattern. The complexity of creating PDFs doesn't interfere with the Assignment Grader's capacity to do its assigned task of grading assignments. In addition, the PDF Generator is still flexible enough to adjust to modifications in the grading procedure without requiring any direct dependencies.
 In summary, the Observer design pattern improves maintainability, encourages a clear separation of concerns, and permits our system to grow gracefully. Our dedication to a stable and expandable design is seen in the graceful interaction between the Assignment Grader and PDF Generator, which is facilitated by the Observer pattern.
 
+Template Design Pattern:
+Furthermore, we utilized the Template Design Pattern in our testing framework to synchronize assignment evaluations throughout different classes. This component is the BaseTest class, or template, which controls how four different JUnit test classes in the AssignmentSpec folder are evaluated.
+The BaseTest class, embodies the main template that encapsulates shared attributes and methods vital for the evaluation process. This template acts as a guide to guarantee consistency and uniformity in the way assignments are evaluated. Its design represents a strategic abstraction, allowing for the encapsulation of core functionalities while permitting customization through extension.
+The four JUnit test classes build upon the BaseTest template, taking on its methods and properties while adding their own unique features to satisfy the demands of different assignment assessments. Through applying this extension, they become a unified team and use the structure of the template to streamline the evaluation process.
+The use of return variables in the JUnit test classes is a notable aspect of this setup. These variables have two functions: they facilitate the overall aggregation of assignment results and, concurrently, provide detailed feedback unique to the class. 
+The approaches of the template are utilized to capture the assessment logic, guaranteeing a uniform methodology for every class.
+In conclusion, the Template Design Pattern, is at the core of this composition. The BaseTest class defines the general structure of an algorithm, assigning specific steps to the subclasses. This pattern offers a straightforward framework for adding functionality without changing the overall structure, in addition to encouraging code reuse and consistency.
+
 
 ***
 **### Implementation:**
