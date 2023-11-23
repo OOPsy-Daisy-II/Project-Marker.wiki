@@ -56,11 +56,22 @@ Design patterns used:
 - Observer to trigger the PDFGenerator to update the PDF
 - 
 
+![Main](https://github.com/OOPsy-Daisy-II/Project-Marker/assets/99511343/efbd3fba-1813-4533-a69b-a5d01e46157f)
 
 Adherence to SOLID: 
 We tried to adhere to SOLID principles as far as possible. Some refactoring could definitely lead to improvement. 
 
 Class Diagram: (attached) 
+![Main](https://github.com/OOPsy-Daisy-II/Project-Marker/assets/99511343/c02130e5-087e-4b99-941c-5bd2efcea765)
+
+Observer design pattern:
+In our application's architecture, we employed the Observer design pattern to synchronize the generation of PDFs effectively with the event of assignment grading. The Assignment Grader, who is assuming the position of the subject, and the PDF Generator, who is carrying out the responsibilities as an observer, are the main players in this performance.
+
+Student assignments are evaluated and graded by the Assignment Grader stand. But since we saw that its duties go beyond simple grading and include events that are brought about by this process, it implements the subject interface. The Assignment Grader becomes the primary focus of emphasis when a new assignment is graded, implying that actions by downstream processes are required.
+The observer interface is implemented by the PDFGenerator. This part is intended to be alert of the activities occurring within the Assignment Grader. Its main responsibility as an observer is to notice and respond to an assignment grading event. When notified, the PDFGenerator class is called on , dynamically generating a PDF document that encapsulates the graded assignment's essence.
+The Observer design pattern is well suited to this scenario. It establishes a one-to-many relationship between objects, ensuring that when one object (the subject) undergoes a change, all its dependents (observers) are notified and updated automatically. This decoupling of the Assignment Grader and the PDF Generator guarantees an adaptive and expandable architecture.
+We are able to create a responsive and modular system by using the Observer pattern. The complexity of creating PDFs doesn't interfere with the Assignment Grader's capacity to do its assigned task of grading assignments. In addition, the PDF Generator is still flexible enough to adjust to modifications in the grading procedure without requiring any direct dependencies.
+In summary, the Observer design pattern improves maintainability, encourages a clear separation of concerns, and permits our system to grow gracefully. Our dedication to a stable and expandable design is seen in the graceful interaction between the Assignment Grader and PDF Generator, which is facilitated by the Observer pattern.
 
 
 ***
