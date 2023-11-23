@@ -98,3 +98,23 @@ Test Cases and Suites:
 Demo Video Link: 
 
 
+Annotated Descriptions of Code Snippets:
+
+![unz](https://github.com/OOPsy-Daisy-II/Project-Marker/assets/98187420/2fcf8cc8-8740-48da-9d96-26239c2540a1)
+
+This Java code defines a class named ConcreteUnZipper that implements the UnZipperInterface. It provides methods for unzipping zip files, obtaining a list of files in a directory, unzipping a list of zip files within a directory, and extracting a list of Java files from a specified folder. The class follows exception handling practices to deal with potential errors during the file operations. Additionally, there are commented-out sections and error-handling code that might be intended for future use or debugging. The class seems to be designed for unzipping and processing files, especially in the context of student assignments.
+
+![junut](https://github.com/OOPsy-Daisy-II/Project-Marker/assets/98187420/7871dd10-9df8-4ab1-94d0-9b1fb56aeec6)
+
+This abstract Java class, named BaseTest, serves as a template for JUnit test classes related to assignments. It contains an integer variable totalScore and a static integer variable finalScore. The class provides a getter method getTotalScore() to retrieve the total score.
+
+The class is designed based on the template design pattern, where it serves as the main template class. The purpose is to facilitate the creation of JUnit test classes for assignments. In this context, there are four JUnit test classes, each corresponding to an assignment class from the "AssignmentSpec" folder. These JUnit test classes adhere to the specifications outlined in Assignment 1. They use appropriate markings and return variables to hold the assignment class scores.
+
+The template design pattern is implemented by having the common attributes and methods in the BaseTest class, which is then extended by the four JUnit test classes. Each JUnit test class overrides the abstract method test() to provide specific functionality for testing the respective assignment class.
+
+The returned scores from the test() method serve both to contribute to the totalScore and to generate feedback in the PDF generator. The finalScore is a static variable, suggesting it might be used to store a cumulative score across all instances of BaseTest or its subclasses.
+
+
+![observer pattern](https://github.com/OOPsy-Daisy-II/Project-Marker/assets/98187420/78d9120e-1659-45c2-b53d-3f2a27c7a837)
+
+This Java code defines a class called AssignmentGrader that implements the Subject interface. It uses the Observer design pattern to notify a list of observers (monitors) when assignments are graded. The class has methods to add, remove, and notify observers. The gradeAssignments method triggers the notification process. The class also includes a method for getting the list of monitors, likely for testing purposes. Additionally, there is a reference to a GradeTemplate object named Grader.
