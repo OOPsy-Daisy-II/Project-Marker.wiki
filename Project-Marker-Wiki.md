@@ -87,7 +87,15 @@ In conclusion, the Template Design Pattern, is at the core of this composition. 
 
 
 How to run: 
+-Open the java project
+-In App.java replace the inputpath with the path to the master Zip file containing the zipped student assignments.
+-Replace the test classes in The AssignmentSpec folder with the test classes you created to test the student assignments.
+-Click Run in in the java project.
+-The application should use the input files and generate a PDF titled AssignmentGrade.pdf containing a breakdown of the student assignments.
+
 Setup Requirements: 
+- A .zip folder containing .zip folders of student assignments
+- a folder containing Junit tests written to assess each assignment.
 
 
 ***
